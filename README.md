@@ -85,9 +85,9 @@ The analysis focuses on answering the following business questions:
 
 | File | Description |
 |---|---|
+| 01_Data_Cleaning.sql | SQL queries for data cleaning |
+| 02_Exploratory_Data_Analysis.sql | SQL queries for exploratory data analysis |
 | layoffs.csv | Original raw dataset |
-| data cleaning.sql | SQL queries for data cleaning |
-| Exploratory Data Analysis Using MySQL.sql | SQL queries for exploratory data analysis |
 | README.md | Project documentation |
 
 ## How to Run the Project
